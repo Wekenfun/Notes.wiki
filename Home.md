@@ -1,3 +1,5 @@
+## PDF Editing
+
 img2pdf *.jpg --output combined.pdf
 
 split or merge PDFs can be done with pdftk
